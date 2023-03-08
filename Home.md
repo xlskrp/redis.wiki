@@ -4,9 +4,11 @@
 $ wget http://download.redis.io/redis-stable.tar.gz
 $ tar xvzf redis-stable.tar.gz
 $ cd redis-stable
+</code></pre>
 
-## 컴파일
+<pre><code>## 컴파일
 $ make
+</code></pre>
 ![image](https://user-images.githubusercontent.com/108176836/223629882-e9eea230-bb7d-480e-961a-faa5e16b2a83.png)
 
 
