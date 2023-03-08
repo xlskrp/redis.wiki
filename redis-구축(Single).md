@@ -1,5 +1,3 @@
-# redis 구축(Single)
-
 <pre><code>## https://redis.io/download/#redis-downloads 사이트에서 직접 다운로드 받아도 됨
 $ wget http://download.redis.io/redis-stable.tar.gz
 $ tar xvzf redis-stable.tar.gz
