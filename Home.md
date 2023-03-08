@@ -1,4 +1,4 @@
-# redis 구축
+# redis 구축(Single)
 
 <pre><code>## https://redis.io/download/#redis-downloads 사이트에서 직접 다운로드 받아도 됨
 $ wget http://download.redis.io/redis-stable.tar.gz
@@ -9,13 +9,13 @@ $ cd redis-stable
 <pre><code>## 컴파일
 $ make
 </code></pre>
-<img src="https://user-images.githubusercontent.com/108176836/223629882-e9eea230-bb7d-480e-961a-faa5e16b2a83.png" width="800px" height="550px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223629882-e9eea230-bb7d-480e-961a-faa5e16b2a83.png" width="800px" height="600px"></img><br/>
 
 
 <pre><code>## redis 설치
 $ sudo make install
 </code></pre>
-<img src="https://user-images.githubusercontent.com/108176836/223630554-170a5521-0eff-4eac-aa0c-dd59fff852a1.png" width="800px" height="450px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223630554-170a5521-0eff-4eac-aa0c-dd59fff852a1.png" width="800px" height="250px"></img><br/>
 
 
 <pre><code>## make 및 make install error 가 발생하는 경우 gcc 버전 확인해볼 것. (Redis 6.0.x 이상 부터는 gcc 4.9 이상이 필요)
