@@ -34,4 +34,7 @@ Master 장애 발생 시
 <img src="https://user-images.githubusercontent.com/108176836/223930922-7003c802-a97f-4e81-ba41-b70156eaa9af.png" width="600px" height="100px"></img><br/>
 <img src="https://user-images.githubusercontent.com/108176836/223931763-b8246ed7-a65b-44ed-9f41-8bcb7239fbb4.png" width="500px" height="300px"></img><br/>
 
+<img src="https://user-images.githubusercontent.com/108176836/223932442-23894e37-ab04-4a55-bb22-e7d5f6254c4a.png" width="600px" height="100px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223932661-060d4548-c411-4c28-b584-2f54311e1369.png" width="800px" height="600px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223932889-5b6a0d18-513c-4570-ba40-eaf1bd6ae4c2.png" width="800px" height="600px"></img><br/>
 
