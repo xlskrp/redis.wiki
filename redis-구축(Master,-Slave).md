@@ -17,6 +17,10 @@ $ nohup ./redis-server /module/redis-stable/conf/redis_6380.conf --bind 0.0.0.0 
 
 6379 (Master)   
 <img src="https://user-images.githubusercontent.com/108176836/223921659-5e0d6f28-cc23-4f9d-9d02-4f429093c633.png" width="600px" height="300px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223927488-4fda2100-94f2-48ab-b9cb-e8b5d303c37a.png" width="800px" height="600px"></img><br/>
+
+
 
 6380 (Slave)   
 <img src="https://user-images.githubusercontent.com/108176836/223922479-8ca3ec0f-6abc-4693-9520-7e7741d293f1.png" width="600px" height="300px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223927740-a2d5a0e8-0eed-4c7e-b9a8-8b00719ac0d1.png" width="800px" height="600px"></img><br/>
