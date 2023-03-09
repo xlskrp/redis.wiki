@@ -24,3 +24,6 @@ $ nohup ./redis-server /module/redis-stable/conf/redis_6380.conf --bind 0.0.0.0 
 6380 (Slave)   
 <img src="https://user-images.githubusercontent.com/108176836/223922479-8ca3ec0f-6abc-4693-9520-7e7741d293f1.png" width="600px" height="300px"></img><br/>
 <img src="https://user-images.githubusercontent.com/108176836/223927740-a2d5a0e8-0eed-4c7e-b9a8-8b00719ac0d1.png" width="800px" height="600px"></img><br/>
+
+Master-Slave 데이터 연동 확인   
+<img src="https://user-images.githubusercontent.com/108176836/223929617-edd105c0-24fa-48eb-8a19-91610196beaf.png" width="500px" height="300px"></img><br/>
