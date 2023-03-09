@@ -26,4 +26,12 @@ $ nohup ./redis-server /module/redis-stable/conf/redis_6380.conf --bind 0.0.0.0 
 <img src="https://user-images.githubusercontent.com/108176836/223927740-a2d5a0e8-0eed-4c7e-b9a8-8b00719ac0d1.png" width="800px" height="600px"></img><br/>
 
 Master-Slave 데이터 연동 확인   
-<img src="https://user-images.githubusercontent.com/108176836/223929617-edd105c0-24fa-48eb-8a19-91610196beaf.png" width="500px" height="300px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223930280-911316d9-faf9-40ac-95ce-5781d88f604e.png" width="500px" height="300px"></img><br/>
+
+
+Master 장애 발생 시   
+<img src="https://user-images.githubusercontent.com/108176836/223930846-5818fa99-2f48-40cd-beca-056c07c8eb13.png" width="600px" height="100px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223930922-7003c802-a97f-4e81-ba41-b70156eaa9af.png" width="600px" height="100px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223931763-b8246ed7-a65b-44ed-9f41-8bcb7239fbb4.png" width="500px" height="300px"></img><br/>
+
+
