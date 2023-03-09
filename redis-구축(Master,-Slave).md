@@ -42,4 +42,10 @@ Master 장애 발생 시
 Slave 승격   
 <img src="https://user-images.githubusercontent.com/108176836/223935012-5800dffb-f9e5-41be-97b7-41e82024ac2a.png" width="600px" height="300px"></img><br/>
 <img src="https://user-images.githubusercontent.com/108176836/223935810-165754ad-1fe9-4918-8d2c-8811dd58ad43.png" width="600px" height="300px"></img><br/>
-<img src="https://user-images.githubusercontent.com/108176836/223936373-6169bd31-cb91-41d5-ab74-2332af0a3267.png" width="1300px" height="200px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223936373-6169bd31-cb91-41d5-ab74-2332af0a3267.png" width="1300px" height="200px"></img><br/>   
+
+<img src="https://user-images.githubusercontent.com/108176836/223939242-16fd9abe-64bb-4024-a2c9-7273428cb9d9.png" width="600px" height="300px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223939450-650039ba-607d-42e9-a06f-9f2c62a64860.png" width="600px" height="300px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223940065-ab8c3d08-4141-4f70-a92a-1fce176002da.png" width="600px" height="400px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223940432-e5e8c264-4983-4774-8f7b-68d8a7e1b05f.png" width="800px" height="600px"></img><br/>
+<img src="https://user-images.githubusercontent.com/108176836/223940859-d3227ffd-1292-4518-a6b4-942fe6139cfd.png" width="1000px" height="600px"></img><br/>
