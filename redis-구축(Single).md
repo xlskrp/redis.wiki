@@ -40,3 +40,10 @@ $ nohup ./redis-server /module/redis-stable/conf/redis_6379.conf --bind 0.0.0.0 
 <img src="https://user-images.githubusercontent.com/108176836/223631115-a7d20c0f-67ab-4ce3-a70e-4e349bb6a18c.png" width="800px" height="150px"></img><br/>
 <img src="https://user-images.githubusercontent.com/108176836/223631228-16c87d76-cc13-421f-a489-8fcb48b043a3.png" width="800px" height="150px"></img><br/>
 
+
+
+
+참고
+====
+* https://it-jinsu.tistory.com/4
+* https://dgkim5360.tistory.com/entry/install-redis-for-linux-or-windows
