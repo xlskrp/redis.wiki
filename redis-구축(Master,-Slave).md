@@ -51,3 +51,9 @@ Slave 승격
 <img src="https://user-images.githubusercontent.com/108176836/223940859-d3227ffd-1292-4518-a6b4-942fe6139cfd.png" width="1000px" height="600px"></img><br/>
 
 <img src="https://user-images.githubusercontent.com/108176836/223941814-c5c700aa-c212-4b36-958d-8ce46d5cc5d4.png" width="600px" height="300px"></img><br/>
+
+
+참고
+====
+* https://www.happykoo.net/@happykoo/posts/51
+* https://velog.io/@limsubin/series/Redis-%EC%9A%B4%EC%98%81
