@@ -57,3 +57,4 @@ Slave 승격
 ====
 * https://www.happykoo.net/@happykoo/posts/51
 * https://velog.io/@limsubin/series/Redis-%EC%9A%B4%EC%98%81
+* http://egloos.zum.com/sweeper/v/3157556
